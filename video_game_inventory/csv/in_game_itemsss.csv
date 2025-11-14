@@ -1,0 +1,1000 @@
+﻿item_id,item_name,item_type,base_cost
+2,Space Invaders,Shooter,26129
+3,Pac-Man,Arcade/Maze,65092
+4,Donkey Kong,Platformer,44341
+5,Super Mario Bros.,Platformer,67819
+6,Tetris,Puzzle,14037
+7,The Legend of Zelda,Action-Adventure,73910
+8,Mega Man 2,Platformer,96684
+9,SimCity,Simulation,56858
+10,Super Mario World,Platformer,26915
+11,Street Fighter II,Fighting,16679
+12,Sonic the Hedgehog,Platformer,91833
+13,Doom,First-Person Shooter (FPS),64751
+14,Pokémon Red/Blue (Gen 1),Role-Playing Game (RPG),34040
+15,Super Metroid,Action-Adventure,99857
+16,Final Fantasy VI,Role-Playing Game (RPG),44806
+17,Chrono Trigger,Role-Playing Game (RPG),6212
+18,Super Mario 64,Platformer,2672
+19,Resident Evil,Survival Horror,35374
+20,Final Fantasy VII,Role-Playing Game (RPG),3298
+21,Castlevania: Symphony of the Night,Action-Adventure,64403
+22,GoldenEye 007,First-Person Shooter (FPS),24191
+23,Metal Gear Solid,Stealth,2536
+24,The Legend of Zelda: Ocarina of Time,Action-Adventure,48323
+25,Half-Life,First-Person Shooter (FPS),11666
+26,StarCraft,Real-Time Strategy (RTS),22555
+27,Tony Hawk's Pro Skater 2,Sports,17313
+28,Deus Ex,Immersive Sim/RPG,74493
+29,Diablo II,Action RPG,85988
+30,Grand Theft Auto III,Action-Adventure,18234
+31,Silent Hill 2,Survival Horror,11907
+32,Halo: Combat Evolved,First-Person Shooter (FPS),45383
+33,Metroid Prime,Action-Adventure,46556
+34,Star Wars: Knights of the Old Republic,Role-Playing Game (RPG),62353
+35,Resident Evil 4,Survival Horror,81800
+36,World of Warcraft,MMORPG,62428
+37,Shadow of the Colossus,Action-Adventure,1759
+38,The Elder Scrolls IV: Oblivion,Open-World RPG,70729
+39,Wii Sports,Sports,70798
+40,BioShock,First-Person Shooter (FPS),14670
+41,Super Mario Galaxy,Platformer,2321
+42,Portal,Puzzle/FPS,82754
+43,Call of Duty 4: Modern Warfare,First-Person Shooter (FPS),39966
+44,Grand Theft Auto IV,Action-Adventure,3052
+45,Fallout 3,Open-World RPG,42090
+46,Uncharted 2: Among Thieves,Action-Adventure,68267
+47,Red Dead Redemption,Action-Adventure,46875
+48,Mass Effect 2,Action RPG,35381
+49,Super Mario Galaxy 2,Platformer,23451
+50,Minecraft,Sandbox/Survival,18452
+51,The Elder Scrolls V: Skyrim,Open-World RPG,44869
+52,Dark Souls,Action RPG,29725
+53,Portal 2,Puzzle/Platformer,70739
+54,Journey,Adventure,12985
+55,Grand Theft Auto V,Action-Adventure,34602
+56,The Last of Us,Action-Adventure,97634
+57,The Witcher 3: Wild Hunt,Open-World RPG,52116
+58,Bloodborne,Action RPG,70142
+59,Metal Gear Solid V: The Phantom Pain,Stealth,69526
+60,Overwatch,Hero Shooter,59794
+61,Uncharted 4: A Thief's End,Action-Adventure,12621
+62,Stardew Valley,Life Simulation,86887
+63,The Legend of Zelda: Breath of the Wild,Action-Adventure,31957
+64,Super Mario Odyssey,Platformer,40239
+65,Hollow Knight,Platformer,85522
+66,Cuphead,Run and Gun,10055
+67,Horizon Zero Dawn,Action RPG,99514
+68,God of War (2018),Action-Adventure,22372
+69,Red Dead Redemption 2,Action-Adventure,90258
+70,Marvel's Spider-Man,Action-Adventure,10326
+71,Sekiro: Shadows Die Twice,Action-Adventure,95026
+72,Resident Evil 2 (Remake),Survival Horror,48854
+73,Death Stranding,Action-Adventure,3493
+74,Disco Elysium,Role-Playing Game (RPG),97777
+75,Animal Crossing: New Horizons,Life Simulation,71209
+76,Hades,Action RPG/Roguelike,33388
+77,Cyberpunk 2077,Action RPG,23961
+78,Demon's Souls (Remake),Action RPG,59152
+79,Hitman 3,Stealth,89794
+80,Resident Evil Village,Survival Horror,21160
+81,Ratchet & Clank: Rift Apart,Platformer/Shooter,15042
+82,Psychonauts 2,Platformer,6619
+83,Forza Horizon 5,Racing,20828
+84,Elden Ring,Action RPG,8817
+85,Horizon Forbidden West,Action RPG,1168
+86,Pokémon Scarlet and Violet,Role-Playing Game (RPG),48796
+87,God of War Ragnarök,Action-Adventure,86317
+88,Call of Duty: Modern Warfare II (2022),First-Person Shooter (FPS),73248
+89,Hogwarts Legacy,Action RPG,17194
+90,Diablo IV,Action RPG,94532
+91,Baldur's Gate 3,Role-Playing Game (RPG),30234
+92,The Legend of Zelda: Tears of the Kingdom,Action-Adventure,45967
+93,Starfield,Action RPG,45317
+94,Marvel's Spider-Man 2,Action-Adventure,4662
+95,Alan Wake 2,Survival Horror,10299
+96,Tekken 8,Fighting,30723
+97,Final Fantasy VII Rebirth,Action RPG,2892
+98,Helldivers 2,Third-Person Shooter (TPS),52121
+99,Stellar Blade,Action-Adventure,96990
+100,Black Myth: Wukong,Action RPG,65707
+101,Asteroids,Shoot 'em up,16705
+102,Frogger,"Arcade, Action",47478
+103,Pitfall!,Platform,51994
+104,Elite,Space Simulation,50379
+105,Castlevania,Action-Platformer,29979
+106,Mega Man 2,Action-Platformer,62635
+107,Prince of Persia,Cinematic Platformer,38437
+108,F-Zero,Racing,41653
+109,Super Mario World,Platform,21179
+110,A Link to the Past,Action-Adventure,32846
+111,Mortal Kombat,Fighting,70846
+112,Daytona USA,Racing,7895
+113,Myst,Puzzle-Adventure,19653
+114,Command & Conquer,Real-Time Strategy (RTS),8215
+115,Chrono Trigger,Role-Playing Game (RPG),54990
+116,Tomb Raider,Action-Adventure,50777
+117,Quake,First-Person Shooter (FPS),82233
+118,GoldenEye 007,First-Person Shooter (FPS),10796
+119,Tekken 3,Fighting,92342
+120,Star Wars: Rogue Squadron,Arcade Flight Simulation,29011
+121,Metal Gear Solid,Stealth,60876
+122,Deus Ex,"Action RPG, Immersive Sim",82978
+123,Tony Hawk's Pro Skater 2,Sports,85874
+124,SSX,"Sports, Racing",29337
+125,Animal Crossing,Life Simulation,16565
+126,Devil May Cry,"Hack and Slash, Action",92777
+127,Kingdom Hearts,Action RPG,93346
+128,Tom Clancy's Splinter Cell,Stealth,61052
+129,Prince of Persia: The Sands of Time,"Action-Adventure, Platformer",4907
+130,Call of Duty,First-Person Shooter (FPS),39517
+131,Burnout 3: Takedown,Racing,77769
+132,Fable,Action RPG,47074
+133,Guitar Hero,Rhythm,96244
+134,Okami,Action-Adventure,66399
+135,Gears of War,Third-Person Shooter (TPS),21373
+136,Uncharted: Drake's Fortune,Action-Adventure,13001
+137,Portal,Puzzle-Platformer,76415
+138,Dead Space,Survival Horror,74167
+139,Batman: Arkham Asylum,Action-Adventure,42028
+140,Assassin's Creed II,Action-Adventure,50036
+141,StarCraft II: Wings of Liberty,Real-Time Strategy (RTS),74899
+142,Limbo,Puzzle-Platformer,78207
+143,Red Dead Redemption,Action-Adventure,28640
+144,Portal 2,Puzzle-Platformer,56239
+145,Dishonored,"Stealth, Action-Adventure",25687
+146,Shovel Knight,Action-Platformer,24233
+147,Bloodborne,Action RPG,38296
+148,Stardew Valley,Farming Simulation RPG,45983
+149,Horizon Zero Dawn,Action RPG,96710
+150,Hades,Roguelike Action RPG,22679
+151,Zork I: The Great Underground Empire,Interactive Fiction,73242
+152,Ms. Pac-Man,Maze,65256
+153,Ultima IV: Quest of the Avatar,Role-Playing Game (RPG),81665
+154,Metal Gear,Stealth,76324
+155,SimCity,City-Building Simulation,91050
+156,Super Metroid,"Action-Adventure, Metroidvania",35639
+157,Day of the Tentacle,Graphic Adventure,43608
+158,Doom II: Hell on Earth,First-Person Shooter (FPS),21233
+159,Civilization II,Turn-Based Strategy (4X),85604
+160,Pokémon Gold and Silver,Role-Playing Game (RPG),43585
+161,Tony Hawk's Pro Skater,Sports,50066
+162,Planescape: Torment,Role-Playing Game (RPG),73064
+163,The Legend of Zelda: Majora's Mask,Action-Adventure,56409
+164,Grand Theft Auto: Vice City,Action-Adventure,95916
+165,Star Wars: Battlefront,Third-Person Shooter (TPS),28922
+166,God of War,"Hack and Slash, Action-Adventure",26070
+167,Forza Motorsport,Racing Simulation,32204
+168,Bully (Canis Canem Edit),Action-Adventure,33605
+169,Portal,First-Person Puzzle-Platformer,87606
+170,Left 4 Dead,First-Person Shooter (FPS),13571
+171,Assassin's Creed,Action-Adventure,77744
+172,Batman: Arkham City,Action-Adventure,33074
+173,Mass Effect 2,Action RPG,46450
+174,League of Legends,Multiplayer Online Battle Arena (MOBA),93697
+175,Rocket League,"Sports, Vehicular Soccer",66976
+176,Undertale,Role-Playing Game (RPG),93513
+177,Stardew Valley,Farming Simulation RPG,83746
+178,DOOM (2016),First-Person Shooter (FPS),81941
+179,Persona 5,Japanese RPG (JRPG),43338
+180,Cuphead,Run and Gun Platformer,39003
+181,Spider-Man (PS4),Action-Adventure,4053
+182,Sekiro: Shadows Die Twice,Action RPG,58871
+183,Control,Action-Adventure,55322
+184,Death Stranding,"Action, Strand Game",2092
+185,Half-Life: Alyx,Virtual Reality (VR) FPS,54454
+186,Ghost of Tsushima,Action-Adventure,4708
+187,Cyberpunk 2077,Action RPG,98535
+188,It Takes Two,"Co-op Action-Adventure, Platformer",78870
+189,Ratchet & Clank: Rift Apart,"Platformer, Third-Person Shooter",89644
+190,Metroid Dread,"Action-Adventure, Metroidvania",43902
+191,Forza Horizon 5,Racing,4287
+192,Halo Infinite,First-Person Shooter (FPS),50091
+193,Kirby and the Forgotten Land,Platformer,85663
+194,Call of Duty: Modern Warfare II (2022),First-Person Shooter (FPS),13622
+195,God of War Ragnarök,Action-Adventure,86298
+196,Hi-Fi Rush,Rhythm-Action,10013
+197,Resident Evil 4 (Remake),"Survival Horror, Third-Person Shooter",63593
+198,Baldur's Gate 3,Role-Playing Game (RPG),32413
+199,Starfield,Action RPG,66143
+200,The Legend of Zelda: Tears of the Kingdom,Action-Adventure,34907
+201,Oregon Trail,"Educational, Simulation",40801
+202,Galaga,Shoot 'em up,47984
+203,Zaxxon,Isometric Shooter,97081
+204,Centipede,Shoot 'em up,57363
+205,Dig Dug,"Arcade, Maze",27891
+206,Joust,"Platform, Action",26472
+207,Duck Hunt,Light Gun Shooter,63565
+208,Gauntlet,"Hack and Slash, Dungeon Crawler",19778
+209,Out Run,Racing,82170
+210,Mike Tyson's Punch-Out!!,"Sports, Fighting",49852
+211,Double Dragon,Beat 'em up,98632
+212,Turrican,Run and Gun,61796
+213,ActRaiser,"Platformer, City-Building Sim",17226
+214,Street Fighter II Turbo,Fighting,73729
+215,Wolfenstein 3D,First-Person Shooter (FPS),18079
+216,Mortal Kombat II,Fighting,38162
+217,System Shock,"Immersive Sim, Action RPG",85311
+218,Wipeout,Racing,73888
+219,Tekken,Fighting,26271
+220,Command & Conquer: Red Alert,Real-Time Strategy (RTS),32101
+221,Age of Empires,Real-Time Strategy (RTS),87643
+222,Gran Turismo,Racing Simulation,16937
+223,StarCraft: Brood War,Real-Time Strategy (RTS),6668
+224,EverQuest,Massively Multiplayer Online RPG (MMORPG),36727
+225,Chrono Cross,Role-Playing Game (RPG),9298
+226,Silent Hill,Survival Horror,83255
+227,Baldur's Gate II: Shadows of Amn,Role-Playing Game (RPG),30306
+228,Max Payne,Third-Person Shooter (TPS),22245
+229,Ico,"Action-Adventure, Puzzle",79419
+230,Warcraft III: Reign of Chaos,Real-Time Strategy (RTS),54967
+231,Star Wars Galaxies,MMORPG,46795
+232,Beyond Good & Evil,Action-Adventure,70173
+233,Half-Life 2,First-Person Shooter (FPS),47955
+234,Need for Speed: Most Wanted (2005),Racing,63475
+235,The Elder Scrolls III: Morrowind,Role-Playing Game (RPG),58390
+236,Garry's Mod,Sandbox,74303
+237,Crysis,First-Person Shooter (FPS),66572
+238,Super Mario Galaxy,Platform,67339
+239,Grand Theft Auto: Chinatown Wars,Action-Adventure,29156
+240,Demon's Souls,Action RPG,36334
+241,Bayonetta,"Hack and Slash, Action",50226
+242,Amnesia: The Dark Descent,Survival Horror,91974
+243,Red Dead Redemption,Action-Adventure,13285
+244,Bastion,Action RPG,60172
+245,Terraria,"Sandbox, Action-Adventure",3393
+246,Journey,Adventure,7345
+247,Hotline Miami,Top-Down Action,86568
+248,"Papers, Please","Simulation, Puzzle",6223
+249,Gone Home,"Exploration, Adventure",25041
+250,Divinity: Original Sin,Role-Playing Game (RPG),66772
+251,Five Nights at Freddy's,Survival Horror,92810
+252,Destiny,"First-Person Shooter (FPS), MMORPG",10463
+253,Inside,Puzzle-Platformer,65846
+254,Forza Horizon 3,Racing,89062
+255,Nier: Automata,Action RPG,41573
+256,Cuphead,Run and Gun Platformer,83225
+257,Celeste,Platformer,61437
+258,Marvel's Spider-Man,Action-Adventure,25522
+259,Devil May Cry 5,"Hack and Slash, Action",26922
+260,Fire Emblem: Three Houses,Tactical RPG,37100
+261,Disco Elysium,Role-Playing Game (RPG),14987
+262,Genshin Impact,Action RPG,30269
+263,Sackboy: A Big Adventure,Platformer,14119
+264,Deathloop,First-Person Shooter (FPS),67281
+265,Psychonauts 2,"Platformer, Action-Adventure",17859
+266,Monster Hunter Rise,Action RPG,21864
+267,Tunic,Action-Adventure,95309
+268,Stray,Adventure,90033
+269,Cult of the Lamb,"Roguelike, Life Simulation",32667
+270,Sifu,"Beat 'em up, Action",43528
+271,Dead Space (Remake),"Survival Horror, TPS",10834
+272,Diablo IV,Action RPG,94171
+273,Sea of Stars,Turn-Based RPG,56757
+274,Alan Wake 2,Survival Horror,95836
+275,Marvel's Spider-Man 2,Action-Adventure,99876
+276,Tekken 8,Fighting,26751
+277,Final Fantasy VII Rebirth,Action RPG,59284
+278,Dragon's Dogma 2,Action RPG,88697
+279,Helldivers 2,Third-Person Shooter (TPS),46042
+280,The Last of Us Part II Remastered,Action-Adventure,30594
+281,Like a Dragon: Infinite Wealth,Role-Playing Game (RPG),96016
+282,Persona 3 Reload,Japanese RPG (JRPG),67792
+283,Skull and Bones,Action-Adventure,21317
+284,Alone in the Dark (2024),Survival Horror,14774
+285,Princess Peach: Showtime!,"Platformer, Action-Adventure",96470
+286,Eiyuden Chronicle: Hundred Heroes,JRPG,13311
+287,Stellar Blade,Action-Adventure,77177
+288,Animal Well,"Platformer, Metroidvania",51681
+289,Paper Mario: The Thousand-Year Door (Remake),RPG,26646
+290,Elden Ring: Shadow of the Erdtree (DLC),Action RPG,18203
+291,S.T.A.L.K.E.R. 2: Heart of Chornobyl,"First-Person Shooter (FPS), Survival Horror",63262
+292,Astro Bot,Platformer,71528
+293,Metaphor: ReFantazio,JRPG,51804
+294,Call of Duty: Black Ops 6,First-Person Shooter (FPS),21823
+295,Assassin's Creed Shadows,"Action-Adventure, Stealth",37976
+296,Mass Effect (Original),Action RPG,83182
+297,Fallout: New Vegas,Action RPG,50795
+298,Disco Elysium - The Final Cut,Role-Playing Game (RPG),44571
+299,It Takes Two,"Co-op Platformer, Action-Adventure",7491
+300,Ghostwire: Tokyo,Action-Adventure,27837
+301,Donkey Kong Jr.,Platform,20848
+302,Spy Hunter,"Vehicular Combat, Racing",69542
+303,Paperboy,"Arcade, Action",71273
+304,Bionic Commando,Action-Platformer,38124
+305,Ninja Gaiden (Arcade),Beat 'em up,32689
+306,Golden Axe,Beat 'em up,99625
+307,Tecmo Super Bowl,"Sports, Football",95399
+308,Secret of Mana,Action RPG,99331
+309,Daytona USA,Racing,63938
+310,Star Wars: TIE Fighter,Space Flight Simulation,70485
+311,Resident Evil 2,Survival Horror,31767
+312,Thief: The Dark Project,Stealth,78263
+313,SSX Tricky,Sports,73705
+314,Medal of Honor: Frontline,First-Person Shooter (FPS),53718
+315,Ratchet & Clank,"Platformer, Third-Person Shooter",18440
+316,The Getaway,Action-Adventure,92554
+317,Star Wars: Knights of the Old Republic II,Role-Playing Game (RPG),87863
+318,God of War II,"Hack and Slash, Action-Adventure",83091
+319,The Orange Box (Portal/HL2),"FPS, Puzzle-Platformer",33664
+320,Burnout Paradise,Racing,65725
+321,Fable II,Action RPG,55923
+322,Left 4 Dead 2,First-Person Shooter (FPS),37078
+323,Uncharted 2: Among Thieves,Action-Adventure,79416
+324,Heavy Rain,"Interactive Drama, QTE",45274
+325,Fallout: New Vegas,Action RPG,83248
+326,Xenoblade Chronicles,JRPG,4903
+327,The Legend of Zelda: Skyward Sword,Action-Adventure,68248
+328,Max Payne 3,Third-Person Shooter (TPS),37511
+329,FTL: Faster Than Light,"Roguelike, Strategy",25773
+330,Far Cry 3,First-Person Shooter (FPS),15781
+331,BioShock Infinite,First-Person Shooter (FPS),38493
+332,Tomb Raider (2013),Action-Adventure,95267
+333,Middle-earth: Shadow of Mordor,Action-Adventure,23002
+334,Destiny,"Looter-Shooter, MMORPG",94609
+335,Ori and the Blind Forest,"Metroidvania, Platformer",9002
+336,Rainbow Six Siege,Tactical Shooter,39027
+337,Dark Souls III,Action RPG,53558
+338,Titanfall 2,First-Person Shooter (FPS),31429
+339,Resident Evil 7: Biohazard,Survival Horror,33777
+340,Super Mario Odyssey,Platform,88613
+341,Monster Hunter: World,Action RPG,54189
+342,A Way Out,Co-op Action-Adventure,85190
+343,Subnautica,"Survival, Exploration",24281
+344,Resident Evil 2 (Remake),Survival Horror,62450
+345,Apex Legends,"Battle Royale, FPS",17133
+346,Outer Wilds,"Exploration, Adventure",50743
+347,Doom Eternal,First-Person Shooter (FPS),45610
+348,Final Fantasy VII Remake,Action RPG,38372
+349,Demon's Souls (Remake),Action RPG,37142
+350,Microsoft Flight Simulator (2020),Simulation,51314
+351,Hitman 3,Stealth,17305
+352,Returnal,"Roguelike, Third-Person Shooter",53764
+353,Inscryption,"Deckbuilding Roguelike, Puzzle",28128
+354,Psychonauts 2,Platformer,49653
+355,Horizon Forbidden West,Action RPG,28543
+356,LEGO Star Wars: The Skywalker Saga,Action-Adventure,68710
+357,Vampire Survivors,"Roguelite, Action",77674
+358,Need for Speed Unbound,Racing,93259
+359,Dead Island 2,"Action RPG, Survival Horror",14658
+360,Jedi Survivor,Action-Adventure,29206
+361,Final Fantasy XVI,Action RPG,10951
+362,Forza Motorsport (2023),Racing Simulation,61525
+363,Super Mario Bros. Wonder,Platform,65929
+364,Lethal Company,"Survival Horror, Co-op",6693
+365,Prince of Persia: The Lost Crown,Metroidvania,25412
+366,Palworld,"Survival, Monster-Catcher",57539
+367,Braid,Puzzle-Platformer,77198
+368,Flower,"Adventure, Art Game",80388
+369,Bayonetta 2,"Hack and Slash, Action",20279
+370,Hollow Knight,Metroidvania,93902
+371,What Remains of Edith Finch,"Exploration, Adventure",28732
+372,Slay the Spire,Roguelike Deck-Builder,48584
+373,Gris,"Platformer, Art Game",89514
+374,Sayonara Wild Hearts,Rhythm-Action,53506
+375,Ori and the Will of the Wisps,"Metroidvania, Platformer",37974
+376,Spiritfarer,"Cozy Management, Adventure",1985
+377,Marvel's Guardians of the Galaxy,Action-Adventure,5046
+378,Chicory: A Colorful Tale,"Adventure, Puzzle",65179
+379,Unpacking,"Puzzle, Zen Game",69708
+380,A Plague Tale: Requiem,"Stealth, Action-Adventure",8147
+381,Pentiment,"Narrative Adventure, RPG",48578
+382,Visions of Mana,Action RPG,76027
+383,Star Wars Outlaws,Action-Adventure,89695
+384,Gears of War: E-Day,Third-Person Shooter (TPS),40132
+385,The Elder Scrolls VI,Role-Playing Game (RPG),88963
+386,Metroid Prime 4: Beyond,Action-Adventure,27860
+387,Grand Theft Auto VI,Action-Adventure,19767
+388,Dragon Age: Dreadwolf,Action RPG,67918
+389,The Witcher 4,Action RPG,38783
+390,Doom: The Dark Ages,First-Person Shooter (FPS),34782
+391,Fable (Reboot),Action RPG,26969
+392,Perfect Dark (Reboot),First-Person Shooter (FPS),29675
+393,Uncharted (Original),Action-Adventure,59338
+394,God of War (PS4),Action-Adventure,77166
+395,Spider-Man: Miles Morales,Action-Adventure,10847
+396,Ratchet & Clank: Rift Apart,"Platformer, TPS",26713
+397,Gran Turismo 7,Racing Simulation,25172
+398,Horizon Call of the Mountain,Virtual Reality (VR) Action-Adventure,67355
+399,Marvel's Wolverine,Action-Adventure,80882
+400,Death Stranding 2: On The Beach,"Action, Strand Game",34507
+401,Zork,Interactive Fiction,35872
+402,Wizardry: Proving Grounds,"RPG, Dungeon Crawler",92347
+403,Archon: The Light and the Dark,"Strategy, Action",20165
+404,Lode Runner,"Platform, Puzzle",9646
+405,Dragon's Lair,"Quick Time Event (QTE), Animation",42003
+406,Marble Madness,"Action, Maze",23777
+407,Ghosts 'n Goblins,Platform,97315
+408,R-Type,Shoot 'em up (Shmup),75856
+409,Dungeon Master,"RPG, Dungeon Crawler",24671
+410,Final Fight,Beat 'em up,63522
+411,Populous,"God Game, Strategy",17555
+412,The Secret of Monkey Island,Point-and-Click Adventure,82218
+413,Wing Commander,Space Flight Simulator,84593
+414,Another World (Out of This World),Cinematic Platformer,93792
+415,Lemmings,"Puzzle, Strategy",21544
+416,Flashback,Cinematic Platformer,65717
+417,Star Control II,"Action-Adventure, Space RPG",61322
+418,Myst,"Puzzle, Adventure",45251
+419,Alone in the Dark,Survival Horror,97993
+420,X-COM: UFO Defense,Turn-Based Strategy,68033
+421,Doom,First-Person Shooter (FPS),34458
+422,The Elder Scrolls: Arena,Action RPG,6180
+423,Earthworm Jim,Run and Gun Platformer,13057
+424,Day of the Tentacle,Point-and-Click Adventure,38840
+425,Theme Hospital,Management Simulation,75413
+426,Final Fantasy Tactics,Tactical RPG,93693
+427,Gran Turismo 2,Racing Simulation,62777
+428,EverQuest,MMORPG,98472
+429,Vagrant Story,Action RPG,45776
+430,Tony Hawk's Pro Skater 2,Sports,86123
+431,SSX,Sports,59663
+432,Devil May Cry,"Hack and Slash, Action",88666
+433,Final Fantasy X,JRPG,45499
+434,Animal Crossing (GC),Life Simulation,18352
+435,Kingdom Hearts,Action RPG,59699
+436,Sly Cooper and the Thievius Raccoonus,"Platform, Stealth",42309
+437,Silent Hill 2,Survival Horror,38872
+438,SOCOM U.S. Navy SEALs,Tactical Shooter,74912
+439,Need for Speed Underground,Racing,32184
+440,The Bard's Tale,RPG,93609
+441,Fable,Action RPG,84751
+442,World of Warcraft,MMORPG,49244
+443,Sid Meier's Civilization IV,Turn-Based Strategy,57538
+444,?kami,Action-Adventure,23119
+445,Wii Sports,"Sports, Party",60467
+446,Uncharted: Drake's Fortune,Action-Adventure,30932
+447,Mass Effect,Action RPG,99656
+448,Flower,"Art Game, Adventure",62672
+449,Trials HD,"Platform, Racing",56747
+450,Limbo,Puzzle-Platformer,6307
+451,StarCraft II: Wings of Liberty,Real-Time Strategy (RTS),58129
+452,Xenoblade Chronicles,JRPG,48342
+453,Rayman Origins,Platformer,98715
+454,Spelunky,Roguelike Platformer,72211
+455,Fire Emblem Awakening,Tactical RPG,32893
+456,Mark of the Ninja,Stealth Platformer,45942
+457,Kerbal Space Program,Space Flight Simulation,15151
+458,Rocket League,Vehicular Soccer,10894
+459,Pillars of Eternity,Role-Playing Game (RPG),30374
+460,Undertale,RPG,8552
+461,Until Dawn,"Interactive Drama, Survival Horror",68148
+462,Stardew Valley,"Life Simulation, RPG",90924
+463,Hitman (2016),Stealth,34657
+464,Firewatch,Adventure,23757
+465,Gears of War 4,Third-Person Shooter (TPS),32796
+466,Prey (2017),"Immersive Sim, FPS",42488
+467,Hellblade: Senua's Sacrifice,Action-Adventure,97783
+468,What Remains of Edith Finch,Adventure,2448
+469,The Evil Within 2,Survival Horror,8301
+470,Into the Breach,Turn-Based Strategy,78533
+471,Dead Cells,"Roguelike, Metroidvania",48632
+472,Valkyria Chronicles 4,Tactical RPG,83304
+473,Sea of Thieves,"Action-Adventure, Sandbox",92014
+474,Subnautica,"Survival, Exploration",18431
+475,Slay the Spire,Roguelike Deck-Builder,82280
+476,Control,"Action-Adventure, Third-Person Shooter",53852
+477,Star Wars Jedi: Fallen Order,Action-Adventure,41500
+478,Outer Wilds,"Exploration, Adventure",10641
+479,Death Stranding,"Action, Strand Game",81343
+480,DOOM Eternal,First-Person Shooter (FPS),10695
+481,Ghost of Tsushima,Action-Adventure,2428
+482,Hades,Roguelike Action RPG,93744
+483,Astro's Playroom,Platformer,8842
+484,Bugsnax,Adventure,32723
+485,Hitman 3,Stealth,19753
+486,Psychonauts 2,"Platformer, Adventure",82325
+487,It Takes Two,Co-op Platformer,78961
+488,Halo Infinite,First-Person Shooter (FPS),17600
+489,Forza Horizon 5,Racing,48057
+490,Tunic,Action-Adventure,95024
+491,Cult of the Lamb,"Roguelike, Life Simulation",18074
+492,Neon White,"First-Person Platformer, Shooter",55784
+493,A Plague Tale: Requiem,"Action-Adventure, Stealth",73430
+494,Bayonetta 3,"Hack and Slash, Action",35333
+495,Call of Duty: Modern Warfare II (2022),First-Person Shooter (FPS),82838
+496,Marvel's Midnight Suns,Tactical RPG,6144
+497,Hi-Fi Rush,Rhythm-Action,23140
+498,Star Wars Jedi: Survivor,Action-Adventure,30539
+499,Street Fighter 6,Fighting,17015
+500,Final Fantasy XVI,Action RPG,26639
+501,Remnant II,"Action RPG, Third-Person Shooter",10414
+502,Armored Core VI: Fires of Rubicon,Mecha Action,6831
+503,Lies of P,Action RPG,89530
+504,Cyberpunk 2077: Phantom Liberty,Action RPG,60375
+505,Marvel's Spider-Man 2,Action-Adventure,51195
+506,Alan Wake 2,"Survival Horror, Action-Adventure",16898
+507,Forza Motorsport (2023),Racing Simulation,69181
+508,Prince of Persia: The Lost Crown,Metroidvania,55996
+509,Helldivers 2,Third-Person Shooter (TPS),10188
+510,Final Fantasy VII Rebirth,Action RPG,29179
+511,Eiyuden Chronicle: Hundred Heroes,JRPG,1760
+512,Stellar Blade,Action-Adventure,23666
+513,Destiny 2: The Final Shape,"Looter-Shooter, MMORPG",60365
+514,Metroid Prime 4: Beyond,Action-Adventure,30881
+515,Dragon Age: Dreadwolf,Action RPG,60503
+516,The Witcher 4,Action RPG,19180
+517,The Elder Scrolls VI,Role-Playing Game (RPG),96831
+518,Perfect Dark (Reboot),First-Person Shooter (FPS),8175
+519,Mass Effect (Sequel),Action RPG,22856
+520,Fable (Reboot),Action RPG,85935
+521,Clockwork Revolution,"Action RPG, FPS",25515
+522,Judas,"First-Person Shooter (FPS), Immersive Sim",48390
+523,Death Stranding 2: On The Beach,"Action, Strand Game",58401
+524,Assassin's Creed Shadows,"Action-Adventure, Stealth",15448
+525,S.T.A.L.K.E.R. 2: Heart of Chornobyl,"FPS, Survival Horror",66593
+526,Star Wars Outlaws,Action-Adventure,12068
+527,Visions of Mana,Action RPG,36853
+528,Dragon's Dogma 2,Action RPG,79583
+529,Wo Long: Fallen Dynasty,Action RPG,50900
+530,Wild Hearts,Action RPG,62442
+531,Crisis Core: Final Fantasy VII Reunion,Action RPG,20360
+532,The Callisto Protocol,"Survival Horror, TPS",94317
+533,Gotham Knights,Action RPG,68252
+534,Mario + Rabbids Sparks of Hope,Tactical RPG,62508
+535,LEGO Star Wars: The Skywalker Saga,Action-Adventure,13357
+536,Tiny Tina's Wonderlands,"Looter Shooter, Action RPG",54777
+537,Ghostwire: Tokyo,Action-Adventure,31949
+538,Horizon Call of the Mountain,Virtual Reality (VR) Action-Adventure,75225
+539,The Last of Us Part I (Remake),"Action-Adventure, Survival Horror",38471
+540,Returnal,"Roguelike, Third-Person Shooter",88746
+541,Inscryption,"Deckbuilding Roguelike, Puzzle",50987
+542,Marvel's Guardians of the Galaxy,Action-Adventure,7246
+543,Unpacking,"Puzzle, Zen Game",83734
+544,Chicory: A Colorful Tale,"Adventure, Puzzle",95010
+545,Ratchet & Clank: Rift Apart,"Platformer, TPS",6785
+546,Sackboy: A Big Adventure,Platformer,37774
+547,Spiritfarer,"Cozy Management, Adventure",71364
+548,Gris,"Platformer, Art Game",31468
+549,Sayonara Wild Hearts,Rhythm-Action,85411
+550,The Vanishing of Ethan Carter,"Adventure, Exploration",67309
+551,Pac-Man,Maze Arcade,13147
+552,Galaga,Fixed Shooter,36107
+553,Ms. Pac-Man,Maze Arcade,52403
+554,Centipede,Fixed Shooter,8779
+555,Joust,"Platform, Arcade",63623
+556,Dig Dug,Maze Arcade,97797
+557,Pole Position,Racing Arcade,53387
+558,Q*bert,"Platform, Arcade",97106
+559,Spy Hunter,Vehicular Combat,44716
+560,Gauntlet,"Hack and Slash, Dungeon Crawler",90372
+561,Out Run,Racing Arcade,76960
+562,Operation Wolf,Rail Shooter,16841
+563,Golden Axe,Beat 'em up,37103
+564,SimAnt: The Electronic Ant Colony,"Life Simulation, RTS",51601
+565,Dune II: The Building of a Dynasty,Real-Time Strategy (RTS),77624
+566,"Settlers, The",Real-Time Strategy (RTS),93854
+567,Warcraft: Orcs & Humans,Real-Time Strategy (RTS),64350
+568,Command & Conquer,Real-Time Strategy (RTS),52851
+569,Heroes of Might and Magic II,Turn-Based Strategy,75285
+570,Total Annihilation,Real-Time Strategy (RTS),28296
+571,Age of Empires,Real-Time Strategy (RTS),21023
+572,Homeworld,Real-Time Strategy (RTS),82607
+573,Age of Mythology,Real-Time Strategy (RTS),87174
+574,Company of Heroes,Real-Time Tactics (RTT),37033
+575,Supreme Commander,Real-Time Strategy (RTS),9383
+576,Sins of a Solar Empire,"4X, Real-Time Strategy (RTS)",13149
+577,Total War: Shogun 2,"Grand Strategy, RTT",64271
+578,XCOM 2,Turn-Based Tactics,78029
+579,Northgard,Real-Time Strategy (RTS),64427
+580,Crusader Kings III,Grand Strategy RPG,36146
+581,Baldur's Gate II: Shadows of Amn,Role-Playing Game (RPG),98346
+582,Planescape: Torment,Role-Playing Game (RPG),77022
+583,Arcanum: Of Steamworks and Magick Obscura,Role-Playing Game (RPG),31898
+584,Neverwinter Nights,Role-Playing Game (RPG),40487
+585,The Witcher,Action RPG,88683
+586,Dragon Age: Origins,Role-Playing Game (RPG),90460
+587,Fallout: New Vegas,Action RPG,14546
+588,Divinity: Original Sin,Tactical RPG,10028
+589,Pillars of Eternity II: Deadfire,Role-Playing Game (RPG),19239
+590,Gothic,Action RPG,22707
+591,E.Y.E: Divine Cybermancy,"Action RPG, FPS",72970
+592,SOMA,Survival Horror,21947
+593,A Hat in Time,Platformer,62482
+594,Iconoclasts,"Platformer, Metroidvania",93850
+595,Return of the Obra Dinn,"Puzzle, Deduction",16029
+596,Untitled Goose Game,"Stealth, Puzzle",40956
+597,Kentucky Route Zero,"Adventure, Magic Realism",85901
+598,Disco Elysium,"Role-Playing Game (RPG), Detective",54652
+599,Outer Wilds,"Exploration, Adventure",80716
+600,Spiritfarer,"Cozy Management, Adventure",45526
+601,Umurangi Generation,First-Person Photography,58518
+602,Loop Hero,"Roguelike, Deck-Building",53135
+603,Unpacking,"Puzzle, Zen Game",30897
+604,Inscryption,"Deckbuilding Roguelike, Puzzle",25643
+605,Trek to Yomi,"Action-Adventure, Side-Scroller",28411
+606,Stray,Adventure,44388
+607,Vampire Survivors,"Roguelite, Bullet Hell",46234
+608,Signalis,Survival Horror,96092
+609,"Tears of the Kingdom, The Legend of Zelda:",Action-Adventure,73880
+610,Resident Evil 4 (Remake),"Survival Horror, TPS",43454
+611,Sea of Stars,Turn-Based RPG,81854
+612,Jusant,"Adventure, Platformer",80524
+613,Cocoon,Puzzle-Adventure,56727
+614,Banishers: Ghosts of New Eden,Action RPG,25023
+615,Elden Ring: Shadow of the Erdtree,Action RPG (DLC),65005
+616,Star Wars: Dark Forces (Remaster),First-Person Shooter (FPS),64878
+617,Super Mario World,Platformer,74712
+618,Chrono Trigger,JRPG,57588
+619,Resident Evil,Survival Horror,69150
+620,GoldenEye 007,First-Person Shooter (FPS),31599
+621,Star Fox 64 (Lylat Wars),Rail Shooter,67259
+622,Banjo-Kazooie,Platformer,45709
+623,Soulcalibur,Fighting,93780
+624,Phantasy Star Online,"Action RPG, MMORPG",85847
+625,Halo 2,First-Person Shooter (FPS),95347
+626,Resident Evil 4,"Survival Horror, TPS",38671
+627,God of War II,"Hack and Slash, Action-Adventure",69842
+628,The Orange Box (Portal),First-Person Puzzle,12238
+629,Gears of War 2,Third-Person Shooter (TPS),62372
+630,Demon's Souls,Action RPG,61230
+631,Heavy Rain,Interactive Drama,20390
+632,Bayonetta,"Hack and Slash, Action",82552
+633,Max Payne 3,Third-Person Shooter (TPS),23124
+634,Tomb Raider (2013),Action-Adventure,13498
+635,Alien: Isolation,"Survival Horror, Stealth",83924
+636,Rainbow Six Siege,"Tactical Shooter, FPS",42894
+637,Doom (2016),First-Person Shooter (FPS),79979
+638,Nier: Automata,Action RPG,64948
+639,Resident Evil 7: Biohazard,"Survival Horror, FPS",19306
+640,God of War (2018),Action-Adventure,85560
+641,Marvel's Spider-Man,Action-Adventure,97909
+642,Resident Evil 2 (Remake),"Survival Horror, TPS",92851
+643,Sekiro: Shadows Die Twice,Action-Adventure,71863
+644,Deathloop,"First-Person Shooter (FPS), Immersive Sim",46781
+645,Guardians of the Galaxy (Marvel's),Action-Adventure,64149
+646,Ghostwire: Tokyo,Action-Adventure,97457
+647,Need for Speed Unbound,Racing,8124
+648,Horizon Call of the Mountain,VR Action-Adventure,48505
+649,Ratchet & Clank: Rift Apart,"Platformer, TPS",31835
+650,Psychonauts 2,"Platformer, Adventure",23554
+651,Zork II: The Wizard of Frobozz,Interactive Fiction,82025
+652,Donkey Kong,"Platform, Arcade",93389
+653,Ms. Pac-Man,Maze Arcade,39937
+654,Pitfall!,Platform,66502
+655,Ultima IV: Quest of the Avatar,Role-Playing Game (RPG),88104
+656,Tetris,Puzzle,51973
+657,Metroid,"Action-Adventure, Platformer",55355
+658,Mike Tyson's Punch-Out!!,"Sports, Boxing",21595
+659,Ninja Gaiden (NES),Action-Platformer,40670
+660,Mega Man 3,Action-Platformer,41412
+661,Civilization I,Turn-Based Strategy (4X),62896
+662,Sonic the Hedgehog 2,Platform,70613
+663,Mortal Kombat,Fighting,68590
+664,Virtua Fighter,Fighting,22284
+665,Super Metroid,"Action-Adventure, Metroidvania",78794
+666,Final Fantasy VI,JRPG,31860
+667,Tekken,Fighting,14902
+668,Wipeout,Racing,28037
+669,Command & Conquer: Red Alert,Real-Time Strategy (RTS),63035
+670,Diablo,Action RPG,96026
+671,Tomb Raider II,Action-Adventure,65289
+672,Gran Turismo,Racing Simulation,82427
+673,Pokémon Red/Blue (Gen 1),Role-Playing Game (RPG),46679
+674,Tenchu: Stealth Assassins,Stealth,20077
+675,Chrono Cross,JRPG,60931
+676,NFL 2K,"Sports, Football",81550
+677,The Legend of Zelda: Majora's Mask,Action-Adventure,72007
+678,Final Fantasy IX,JRPG,34019
+679,Grand Theft Auto: Vice City,Action-Adventure,6908
+680,The Elder Scrolls III: Morrowind,Action RPG,32096
+681,Kingdom Hearts II,Action RPG,5136
+682,Forza Motorsport,Racing Simulation,27071
+683,Guitar Hero,Rhythm,57821
+684,God of War,"Hack and Slash, Action-Adventure",2284
+685,Dead Rising,"Survival Horror, Beat 'em up",52282
+686,Skate,"Sports, Skateboarding",86921
+687,Uncharted 2: Among Thieves,Action-Adventure,98448
+688,Batman: Arkham Asylum,Action-Adventure,4463
+689,Assassin's Creed II,Action-Adventure,74849
+690,Red Dead Redemption,Action-Adventure,95489
+691,Hotline Miami,Top-Down Action,2470
+692,Dishonored,"Stealth, Action-Adventure",55782
+693,Middle-earth: Shadow of Mordor,Action-Adventure,40646
+694,Sunset Overdrive,"Action-Adventure, Third-Person Shooter",13758
+695,The Binding of Isaac: Rebirth,"Roguelite, Shooter",48217
+696,Cities: Skylines,City-Builder Simulation,29920
+697,Final Fantasy XV,Action JRPG,63468
+698,INSIDE,Puzzle-Platformer,59347
+699,Resident Evil Village,"Survival Horror, FPS",96798
+700,Tales of Arise,Action JRPG,63152
+701,Ghost Recon Breakpoint,Tactical Shooter,50506
+702,Death Stranding,"Action, Strand Game",52391
+703,Xenoblade Chronicles 2,JRPG,93019
+704,NieR Replicant ver.1.22,Action RPG,42081
+705,Starfield,Action RPG,97434
+706,Diablo IV,Action RPG,71419
+707,Mortal Kombat 1,Fighting,66424
+708,Street Fighter 6,Fighting,64649
+709,The Crew Motorfest,Racing,85066
+710,Tekken 8,Fighting,51071
+711,Like a Dragon: Infinite Wealth,JRPG,59638
+712,Persona 3 Reload,JRPG,17896
+713,Prince of Persia: The Lost Crown,Metroidvania,23798
+714,Palworld,"Survival, Monster-Catcher",97193
+715,Helldivers 2,Third-Person Shooter (TPS),74523
+716,Final Fantasy VII Rebirth,Action JRPG,76231
+717,Dragon's Dogma 2,Action RPG,21843
+718,Princess Peach: Showtime!,"Platformer, Action-Adventure",10028
+719,Stellar Blade,Action-Adventure,2560
+720,Paper Mario: The Thousand-Year Door (Remake),RPG,59779
+721,Visions of Mana,Action JRPG,73515
+722,Star Wars Outlaws,Action-Adventure,62594
+723,S.T.A.L.K.E.R. 2: Heart of Chornobyl,"FPS, Survival Horror",44216
+724,Metaphor: ReFantazio,JRPG,44930
+725,Call of Duty: Black Ops 6,First-Person Shooter (FPS),16579
+726,Assassin's Creed Shadows,"Action-Adventure, Stealth",86169
+727,Grand Theft Auto VI,Action-Adventure,54511
+728,Death Stranding 2: On The Beach,"Action, Strand Game",3450
+729,The Elder Scrolls VI,Role-Playing Game (RPG),15591
+730,Super Mario Bros. 3,Platform,76406
+731,The Legend of Zelda: A Link to the Past,Action-Adventure,9097
+732,Final Fantasy VII,JRPG,54366
+733,Quake III Arena,First-Person Shooter (FPS),39551
+734,Burnout Paradise,Racing,65646
+735,Borderlands 2,"Action RPG, FPS",21991
+736,BioShock Infinite,First-Person Shooter (FPS),73214
+737,Persona 5,JRPG,50964
+738,Horizon Zero Dawn,Action RPG,31309
+739,God of War (2018),Action-Adventure,87480
+740,Sekiro: Shadows Die Twice,Action-Adventure,84305
+741,Marvel's Spider-Man: Miles Morales,Action-Adventure,12391
+742,Ratchet & Clank: Rift Apart,"Platformer, TPS",34181
+743,Gran Turismo 7,Racing Simulation,3264
+744,Horizon Forbidden West,Action RPG,65778
+745,Pokémon Violet/Scarlet (Gen 9),Role-Playing Game (RPG),9190
+746,Forspoken,Action RPG,13917
+747,Jedi: Fallen Order,Action-Adventure,51636
+748,Madden NFL 25,"Sports, Football",57982
+749,NBA 2K25,"Sports, Basketball",44703
+750,EA Sports FC 25,"Sports, Soccer/Football",27492
+751,Castle Wolfenstein,Stealth Action,16313
+752,Dig Dug,Maze Arcade,66604
+753,Manic Miner,Platform,86379
+754,"Bards Tale, The","RPG, Dungeon Crawler",84735
+755,Ghost 'n Goblins,"Platform, Run and Gun",7788
+756,Space Harrier,Rail Shooter,59561
+757,Final Fantasy (NES),JRPG,7102
+758,NetHack,Roguelike,46573
+759,Wasteland,RPG,51298
+760,Super Mario Land,Platform,23202
+761,Zelda II: The Adventure of Link,"Action RPG, Platformer",31459
+762,Civilization I,Turn-Based Strategy (4X),53810
+763,Sonic the Hedgehog (Genesis),Platform,36946
+764,Star Control II,"Space Adventure, RPG",33373
+765,The 7th Guest,"Puzzle, Adventure",99723
+766,Transport Tycoon,"Business Simulation, Tycoon",81396
+767,Jagged Alliance,Tactical RPG,15578
+768,EarthBound (Mother 2),JRPG,74839
+769,The Need for Speed (1994),Racing,50881
+770,Sid Meier's Colonization,Turn-Based Strategy (4X),11075
+771,Suikoden,JRPG,69851
+772,Dungeon Keeper,"Real-Time Strategy, Management Sim",79103
+773,Heroes of Might and Magic III,Turn-Based Strategy,77310
+774,RollerCoaster Tycoon,Construction & Management Sim,53675
+775,Midtown Madness,Racing,7803
+776,Unreal Tournament,First-Person Shooter (FPS),55626
+777,Hitman: Codename 47,Stealth,29046
+778,The World Ends with You,Action JRPG,24500
+779,Dragon Quest VIII,JRPG,87500
+780,Phantasy Star Online,"Action RPG, MMORPG",91236
+781,Age of Empires II: The Age of Kings,Real-Time Strategy (RTS),69907
+782,Final Fantasy XI Online,MMORPG,22603
+783,Dark Age of Camelot,MMORPG,28860
+784,Sly Cooper and the Thievius Raccoonus,"Platformer, Stealth",37341
+785,Ratchet & Clank: Going Commando,"Platformer, Third-Person Shooter",52492
+786,Need for Speed Underground 2,Racing,11675
+787,Psychonauts,"Platformer, Action-Adventure",29150
+788,Shadow of the Colossus,Action-Adventure,53263
+789,Yakuza (Ryu Ga Gotoku),Action-Adventure,8107
+790,Gears of War,Third-Person Shooter (TPS),50030
+791,BioShock,"First-Person Shooter (FPS), Immersive Sim",58281
+792,Super Mario Galaxy 2,Platform,7588
+793,Alan Wake,"Action-Adventure, Survival Horror",71722
+794,Minecraft,"Sandbox, Survival",96635
+795,The Elder Scrolls V: Skyrim,Action RPG,37058
+796,Sleeping Dogs,Action-Adventure,96038
+797,Hotline Miami,Top-Down Action,80575
+798,Don't Starve,Survival,6986
+799,RimWorld,"Construction & Management Sim, Sandbox",52611
+800,Subnautica,"Survival, Exploration",47548
+801,Oxygen Not Included,"Survival, Base-Building",28073
+802,Valheim,"Survival, Sandbox",22701
+803,Kenshi,Sandbox RPG,72466
+804,Dyson Sphere Program,Factory-Building Simulation,22273
+805,Satisfactory,Factory-Building Simulation,81165
+806,Factorio,Factory-Building Simulation,78165
+807,The Witness,Puzzle,47016
+808,Inside,Puzzle-Platformer,10722
+809,Firewatch,Adventure,78179
+810,Telling Lies,Interactive Movie,49664
+811,Outer Wilds,"Exploration, Adventure",28347
+812,What Remains of Edith Finch,Adventure,24775
+813,Unpacking,"Puzzle, Zen Game",46900
+814,Chicory: A Colorful Tale,"Adventure, Puzzle",17129
+815,Gris,"Platformer, Art Game",73535
+816,Sayonara Wild Hearts,Rhythm-Action,41294
+817,Cadence of Hyrule,"Rhythm, Roguelike",95385
+818,Crypt of the NecroDancer,"Rhythm, Roguelike",62659
+819,Darkest Dungeon,Roguelike RPG,57300
+820,Slay the Spire,Roguelike Deck-Builder,30057
+821,Monster Hunter Generations Ultimate,Action RPG,77582
+822,Yakuza 0,"Action-Adventure, JRPG",8860
+823,Persona 4 Golden,JRPG,5231
+824,Ni no Kuni: Wrath of the White Witch,JRPG,43967
+825,Bravely Default,JRPG,13915
+826,Xenoblade Chronicles X,JRPG,25324
+827,Fire Emblem: Three Houses,Tactical RPG,81520
+828,The Legend of Heroes: Trails of Cold Steel,JRPG,45424
+829,Octopath Traveler,JRPG,34604
+830,Dragon Quest XI S: Echoes of an Elusive Age,JRPG,70891
+831,Tales of Berseria,Action JRPG,21886
+832,Code Vein,Action RPG,48332
+833,Genshin Impact,"Action RPG, Gacha",56751
+834,Honkai: Star Rail,"Turn-Based RPG, Gacha",38693
+835,Phantasy Star Online 2,"Action RPG, MMORPG",45239
+836,Elden Ring: Shadow of the Erdtree,Action RPG (Expansion),35096
+837,Kingdom Come: Deliverance II,Action RPG,74901
+838,Metal Gear Solid: Delta,Stealth (Remake),33948
+839,Clair Obscur: Expedition 33,JRPG,22178
+840,Ghost of Y?tei,Action-Adventure,57465
+841,Jedi: Fallen Order,Action-Adventure,86379
+842,Deathloop,"FPS, Immersive Sim",26749
+843,Returnal,"Roguelike, TPS",95305
+844,Halo Infinite,First-Person Shooter (FPS),73994
+845,Horizon Forbidden West,Action RPG,18765
+846,Splatoon 3,Third-Person Shooter (TPS),73444
+847,Mario + Rabbids Sparks of Hope,Tactical RPG,76446
+848,The Callisto Protocol,"Survival Horror, TPS",4627
+849,Wo Long: Fallen Dynasty,Action RPG,72532
+850,Amnesia: The Bunker,Survival Horror,98590
+851,Spacewar!,Shooter,63895
+852,Computer Space,Shooter,88175
+853,Pong,"Sports, Arcade",97974
+854,Space Invaders,Fixed Shooter,80714
+855,Asteroids,Multi-directional Shooter,58252
+856,Battlezone (Arcade),"Tank Simulation, FPS",33108
+857,Pac-Man,Maze Arcade,97762
+858,Donkey Kong,"Platform, Arcade",35546
+859,Ms. Pac-Man,Maze Arcade,59296
+860,Q*bert,"Puzzle, Arcade",21641
+861,Joust,"Platform, Arcade",88053
+862,Dig Dug,Maze Arcade,30794
+863,Dragon's Lair,Quick Time Event (QTE),95945
+864,Gauntlet,"Hack and Slash, Dungeon Crawler",96664
+865,Gradius,Horizontal Shooter (Shmup),54811
+866,R-Type,Horizontal Shooter (Shmup),35107
+867,Operation Wolf,Rail Shooter,61056
+868,Final Fight,Beat 'em up,41635
+869,Populous,"God Game, Strategy",70741
+870,Wing Commander,Space Combat Sim,31929
+871,Street Fighter II: The World Warrior,Fighting,44749
+872,Dune II: The Building of a Dynasty,Real-Time Strategy (RTS),75804
+873,Virtua Racing,Racing,87291
+874,UFO: Enemy Unknown (X-COM),Turn-Based Strategy,1644
+875,Twisted Metal,Vehicular Combat,70712
+876,Panzer Dragoon,Rail Shooter,64503
+877,Metal Slug,Run and Gun,42723
+878,Quake,First-Person Shooter (FPS),50850
+879,Diddy Kong Racing,Kart Racing,27811
+880,Homeworld,Real-Time Strategy (RTS),82250
+881,Soulcalibur,Fighting,51937
+882,Unreal Tournament,First-Person Shooter (FPS),71887
+883,Diablo II,Action RPG,60207
+884,Shenmue,Action-Adventure,9130
+885,Ico,"Action-Adventure, Puzzle",98916
+886,Tom Clancy's Splinter Cell,Stealth Action,23154
+887,F-Zero GX,Racing,57188
+888,Beyond Good & Evil,Action-Adventure,33994
+889,Burnout 3: Takedown,"Racing, Vehicular Combat",98244
+890,Jade Empire,Action RPG,2039
+891,Wii Sports,"Sports, Party",97260
+892,Team Fortress 2,First-Person Shooter (FPS),89393
+893,Burnout Paradise,Racing,92903
+894,Demon's Souls,Action RPG,72030
+895,Heavy Rain,Interactive Drama,39067
+896,Limbo,Puzzle-Platformer,72760
+897,StarCraft II: Wings of Liberty,Real-Time Strategy (RTS),78513
+898,L.A. Noire,Detective Adventure,21591
+899,The Walking Dead (Telltale),Episodic Graphic Adventure,6944
+900,FTL: Faster Than Light,"Roguelike, Strategy",95822
+901,XCOM: Enemy Unknown,Turn-Based Tactics,4941
+902,Tomb Raider (2013),Action-Adventure,42246
+903,"Papers, Please","Simulation, Puzzle",83022
+904,Divinity: Original Sin,Tactical RPG,96975
+905,Sunset Overdrive,"Action-Adventure, TPS",95818
+906,Cities: Skylines,City-Builder Simulation,37317
+907,Kerbal Space Program,Space Flight Simulation,86633
+908,Rocket League,"Sports, Vehicular Soccer",18296
+909,The Witness,Puzzle,8590
+910,INSIDE,Puzzle-Platformer,57061
+911,Planet Coaster,Construction & Management Sim,41772
+912,What Remains of Edith Finch,"Exploration, Adventure",85886
+913,Prey (2017),"FPS, Immersive Sim",89683
+914,Two Point Hospital,Management Simulation,38703
+915,Return of the Obra Dinn,"Puzzle, Deduction",71969
+916,Disco Elysium,"RPG, Detective",25338
+917,Outer Wilds,"Exploration, Adventure",99819
+918,Death Stranding,"Action, Strand Game",17321
+919,DOOM Eternal,First-Person Shooter (FPS),89927
+920,Microsoft Flight Simulator (2020),Simulation,69604
+921,Hades,"Roguelite, Action RPG",98369
+922,Hitman 3,Stealth,89628
+923,Returnal,"Roguelike, TPS",50238
+924,Inscryption,"Deckbuilding Roguelike, Puzzle",17109
+925,Tunic,Action-Adventure,38033
+926,Stray,Adventure,26405
+927,Pentiment,Narrative Adventure,42029
+928,Hi-Fi Rush,Rhythm-Action,88637
+929,Dave the Diver,"RPG, Management",84582
+930,Pikmin 4,Real-Time Strategy (RTS),42706
+931,Jusant,"Adventure, Platformer",19177
+932,Cocoon,Puzzle-Adventure,16906
+933,Prince of Persia: The Lost Crown,Metroidvania,23508
+934,Helldivers 2,Third-Person Shooter (TPS),83248
+935,Braid,Puzzle-Platformer,98246
+936,Flower,"Adventure, Art Game",21744
+937,Bayonetta 2,"Hack and Slash, Action",30185
+938,Hollow Knight,Metroidvania,3933
+939,Slay the Spire,Roguelike Deck-Builder,13434
+940,Gris,"Platformer, Art Game",12828
+941,Sayonara Wild Hearts,Rhythm-Action,21593
+942,Ori and the Will of the Wisps,"Metroidvania, Platformer",53728
+943,Spiritfarer,"Cozy Management, Adventure",67431
+944,Unpacking,"Puzzle, Zen Game",51487
+945,Chicory: A Colorful Tale,"Adventure, Puzzle",31894
+946,A Plague Tale: Requiem,"Stealth, Action-Adventure",73664
+947,Diablo IV,Action RPG,9829
+948,Final Fantasy XVI,Action RPG,78356
+949,Starfield,Action RPG,94304
+950,Marvel's Spider-Man 2,Action-Adventure,3791
+951,Tekken 8,Fighting,57997
+952,Mortal Kombat 1,Fighting,24665
+953,Street Fighter 6,Fighting,52648
+954,Guilty Gear Strive,Fighting,25275
+955,Killer Instinct (2013),Fighting,25664
+956,Forza Motorsport (2023),Racing Simulation,74695
+957,Gran Turismo 7,Racing Simulation,2865
+958,F1 24,Racing Simulation,51904
+959,EA Sports WRC,Racing Simulation,6110
+960,Assetto Corsa Competizione,Racing Simulation,58473
+961,Madden NFL 25,"Sports, Football",36980
+962,NBA 2K25,"Sports, Basketball",20428
+963,NHL 25,"Sports, Hockey",51328
+964,MLB The Show 24,"Sports, Baseball",7160
+965,EA Sports FC 25,"Sports, Soccer/Football",58132
+966,WWE 2K24,"Fighting, Wrestling",63202
+967,Tony Hawk's Pro Skater 1 + 2,"Sports, Skateboarding",34943
+968,OlliOlli World,"Sports, Skateboarding",24529
+969,Skate 3,"Sports, Skateboarding",28027
+970,Pro Evolution Soccer 2021,"Sports, Soccer/Football",66461
+971,Football Manager 2024,Management Simulation,33625
+972,Out of the Park Baseball 25,Management Simulation,60515
+973,Prison Architect,Construction & Management Sim,95759
+974,Jurassic World Evolution 2,Construction & Management Sim,51994
+975,Parkitect,Construction & Management Sim,44945
+976,Frostpunk,"City-Builder, Survival",98777
+977,They Are Billions,"RTS, Survival",61974
+978,Deep Rock Galactic,"FPS, Co-op",20299
+979,Warframe,"Looter Shooter, Action RPG",81482
+980,Path of Exile,Action RPG,55353
+981,Rust,Survival,49755
+982,Valheim,"Survival, Sandbox",91489
+983,Project Zomboid,"Survival Horror, Sandbox",8177
+984,DayZ,"Survival, MMORPG",36980
+985,Ark: Survival Ascended,"Survival, Sandbox",49243
+986,No Man's Sky,"Space Exploration, Survival",24590
+987,Elite Dangerous,"Space Simulation, MMORPG",90433
+988,EVE Online,Space MMORPG,50803
+989,Star Citizen,"Space Simulation, MMO",29750
+990,Forza Horizon 5,"Racing, Open World",33413
+991,The Crew Motorfest,"Racing, Open World",16400
+992,Need for Speed Unbound,Racing,14079
+993,Dirt Rally 2.0,Racing Simulation,37528
+994,Grid Legends,Racing,15983
+995,Hot Wheels Unleashed 2,Arcade Racing,88960
+996,Crash Team Racing Nitro-Fueled,Kart Racing,35770
+997,Mario Kart 8 Deluxe,Kart Racing,48445
+998,Final Fantasy XIV: Endwalker,MMORPG (Expansion),18335
+999,New World,MMORPG,83550
+1000,Guild Wars 2,MMORPG,98570
